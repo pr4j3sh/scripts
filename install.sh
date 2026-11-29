@@ -8,7 +8,7 @@ REPO_RAW="https://raw.githubusercontent.com/pr4j3sh/scripts/master"
 BIN_DIR="$HOME/.local/bin"
 
 # name-in-repo (without .sh) -> installed command name
-SCRIPTS=(gt)
+SCRIPTS=(gt rmtrash)
 
 mkdir -p "$BIN_DIR"
 
